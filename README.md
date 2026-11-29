@@ -1,6 +1,6 @@
 # Portfolio-Raff
 
-🇬🇧 English | [🇮🇹 Italiano](README.it.md)
+🇬🇧 English | [🇮🇹 Italiano](README-portfolio.it.md)
 
 Personal portfolio landing page of a junior web developer, built with plain **HTML, CSS and JavaScript**.
 
