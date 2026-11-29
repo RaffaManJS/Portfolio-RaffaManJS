@@ -4,7 +4,7 @@
 
 Personal portfolio landing page of a junior web developer, built with plain **HTML, CSS and JavaScript**.
 
-🔗 **Live site:** _add the link here once published_
+🔗 **Live site:** https://portfolio-raffamanjs.netlify.app/
 
 ## About
 

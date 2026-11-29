@@ -4,7 +4,7 @@
 
 Landing page del portfolio personale di uno sviluppatore web junior, realizzata con **HTML, CSS e JavaScript** puri.
 
-🔗 **Sito online:** _aggiungi qui il link dopo la pubblicazione_
+🔗 **Sito online:** https://portfolio-raffamanjs.netlify.app/
 
 ## Chi sono
 
