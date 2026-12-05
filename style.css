@@ -107,6 +107,7 @@ nav {
     height: auto;
     border-radius: 50%;
     object-fit: cover;
+    object-position: 80% center;
     border: 2px solid #6e6e6e59;
     background-color: rgb(37, 37, 37);
     box-shadow: 0 0 25px rgba(255, 255, 255, 0.05);
